@@ -27,7 +27,7 @@
     "@parcel/optimizer-data-url": "^2.16.4",
     "@parcel/resolver-glob": "^2.16.4",
     "@parcel/transformer-inline-string": "^2.16.4",
-    "eslint": "^10.10.0",
+    "eslint": "^10.16.0",
     "gh-pages": "^6.3.0",
     "globals": "^17.12.0",
     "parcel": "^2.16.4",
